@@ -8,9 +8,9 @@
     "smoke": "cucumber-js src/test/features --tags @smoke",
     "regression": "cucumber-js src/test/features --tags @regression",
     "parallel": "cucumber-js src/test/features --parallel 2",
-    "failed": "cucumber-js @rerun.txt",
+    "failed": "cucumber-js -p rerun",
     "ci": "cucumber-js src/test/features --tags @smoke --format json:reports/report.json",
-    "posttest": "npx ts-node src/helper/report.ts"
+    "posttest": "npx ts-node src/helper/report.mts"
   },
   "keywords": [],
   "author": "",
@@ -20,10 +20,10 @@
     "@cucumber/cucumber": "^13.0.0",
     "@playwright/test": "^1.61.1",
     "@types/node": "^26.1.0",
-    "multiple-cucumber-html-reporter": "^3.8.0",
     "ts-node": "^10.9.2"
   },
   "dependencies": {
+    "multiple-cucumber-html-reporter": "^3.10.0",
     "typescript": "^6.0.3"
   }
 }

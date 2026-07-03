@@ -1,7 +1,7 @@
-import * as report from "multiple-cucumber-html-reporter";
+import report from "multiple-cucumber-html-reporter";
 report.generate({
-  jsonDir: "test-results",
-  reportPath: "./",
+  jsonDir: "reports",
+  reportPath: "reports/html",
   reportName: "Playwright BDD Report",
   pageTitle: "BookCart App test report",
   displayDuration: false,
